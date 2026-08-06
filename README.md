@@ -59,26 +59,6 @@ A production-inspired URL shortener demonstrating backend concepts including cac
 
 **Tech Stack:** Flask • SQLAlchemy • PostgreSQL • Redis • Celery • Docker
 
----
-
-### 🚀 ITSM Pro
-
-Production-style IT Service Management platform inspired by enterprise IT workflows.
-
-**Repository:** [GitHub](https://github.com/rawoolshital-91/Itsm-pro)
-
-**Live Demo:** Coming Soon
-
-#### **Key Features**
-
-* Asset, Incident and Change Management modules
-* REST APIs with Swagger/OpenAPI documentation
-* Dockerized for local, repeatable setup
-
-**Tech Stack:** Django • Django REST Framework • PostgreSQL • Docker • JWT Authentication • Swagger/OpenAPI
-
----
-
 ### 🌐 Portfolio Website
 
 A responsive portfolio showcasing my professional experience.
