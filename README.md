@@ -2,7 +2,7 @@
 
 ## Full-Stack Python Developer | Python | Flask | Django | Django REST Framework | PostgreSQL | Docker
 
-Python Full-Stack Developer with 2 years of hands-on experience building internal dashboard using Flask, Python, HTML, CSS. I also completed a 6-month Full-Stack Python certification covering Django, Django REST Framework, and modern web application development. Before transitioning into software development, I spent 6 years in Networking bringing strong expertise in production support, troubleshooting, and system reliability.
+Python Full-Stack Developer with 3 years of hands-on experience building internal dashboard using Flask, Python, HTML, CSS. I also completed a 6-month Full-Stack Python certification covering Django, Django REST Framework, and modern web application development. Before transitioning into software development, I spent 5 years in Networking bringing strong expertise in production support, troubleshooting, and system reliability.
 
 I bring that infrastructure and troubleshooting background into how I build software: I care about reliability, clear data flow, and systems that hold up under real usage not just features that work in a demo.
 
@@ -14,7 +14,7 @@ I bring that infrastructure and troubleshooting background into how I build soft
 
 ## 🚀 Tech Stack
 
-### **Core (2 years hands-on)**
+### **Core (3 years hands-on)**
 
 * Python
 * Flask
@@ -36,8 +36,8 @@ I bring that infrastructure and troubleshooting background into how I build soft
 
 ## 💼 Professional Experience
 
-* 💻 2 years building internal dashboards and web tools using Flask, Python, HTML, and CSS.
-* 🌐 6 years of Networking & IT Operations, including SolarWinds SWQL scripting for infrastructure health monitoring.
+* 💻 3 years building internal dashboards and web tools using Flask, Python, HTML, and CSS.
+* 🌐 5 years of Networking & IT Operations, including SolarWinds SWQL scripting for infrastructure health monitoring.
 * 📍 Pune, India
 
 ## 📌 Featured Projects
